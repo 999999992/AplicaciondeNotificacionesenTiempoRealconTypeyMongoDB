@@ -122,8 +122,3 @@ Manejo de Eventos Globales: Escucha los eventos de Socket.IO que el controlador 
 <img width="1631" height="973" alt="ZLHDRzf04BqZyHz6kSIMKf9MFN6eKapQK9KG6K8lbQgDFKasDRlEVhZmatheeUfFu8zrPeq1awWg4k3TVJFpvitpdbidZFEBejjnqXK87mh_g257IF5UMcV2yutrmaWDAxZIJjx9J6Ho_KTrEzsEo9msa1GIbKCG5f9kfwIKCfEbK0wEfCfnsNjmY-" src="https://github.com/user-attachments/assets/02cfb9e0-86f1-4759-b648-b714d26d64ff" />
 <img width="1048" height="956" alt="ZLN1Rjim3BqRy3_mDWTBqhin5CsQO6YnmaMIReTX1zLYNQsAv4fokgpeL_KJzcEZB2Tsd0JO9OZ9zqZnFPc-i8uPLwra73dX9C9KiCAm5GEES2cPHHj7SVG1HYEOAISuusXX0vyfuo5JvhIbP1pb1BPmPz5udDl0Qnm1V0J1KyZkVs7khdY8L8" src="https://github.com/user-attachments/assets/0b0220ee-d833-4062-97f4-5edbc2f83c1d" />
 <img width="2322" height="496" alt="Untitled diagram-2025-10-28-023816" src="https://github.com/user-attachments/assets/e6813876-8888-43ce-9c36-b933f1a354d4" />
-
-
-
-
-.env / .env.example -> Variables de configuración del entorno.
