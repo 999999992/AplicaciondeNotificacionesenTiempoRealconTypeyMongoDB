@@ -6,13 +6,13 @@ La arquitectura consiste en seguir un patron de diseño y utiliza TypeORM con Mo
 # 🌟 Características Principales
 API RESTful: Gestión completa de usuarios (registro, login, obtención y eliminación).
 
-Tiempo Real: Implementación de Socket.IO para el manejo de usuarios conectados y el envío de notificaciones directas. El backend notifica al frontend sobre eventos críticos  (nuevo usuario, inicio de sesión, eliminación).
+Tiempo Real: Implementación de Socket.IO para el manejo de usuarios conectados y el envío de notificaciones directas. El backend notifica al frontend sobre eventos críticos (nuevo usuario, inicio de sesión, eliminación).
 
 Base de Datos: Persistencia de datos mediante TypeORM con MongoDB.
 
-Autenticación: Uso de JSON Web Tokens (JWT) y Passport.js para proteger las rutas.
+Autenticación: Usa JSON Web Tokens (JWT) y Passport.js para proteger las rutas.
 
-Validación de Datos: Uso de Joi para asegurar la integridad de los datos de entrada (DTOs).
+Validación de Datos: Utiliza Joi para asegurar la integridad de los datos de entrada (DTOs).
 
 Frontend Estático: Sirve una interfaz de usuario básica (index.html) para probar la funcionalidad de registro y las notificaciones en tiempo real.
 
@@ -36,11 +36,11 @@ dotenv: Gestión de variables de entorno.
 
 # 📂 Estructura del Proyecto (Archivos Clave) 
 
-El proyecto está organizado de la siguiente manera, con énfasis en los archivos clave para la gestión de la API y el tiempo real:
+El proyecto se organiza de la siguiente manera, con énfasis en los archivos clave para la gestión de la API y el tiempo real:
 
-index.js: Punto de entrada. Inicializa el servidor HTTP, configura Socket.IO, conecta la DB y arranca la aplicación.
+index.js -> Punto de entrada: Inicializa el servidor HTTP, configura Socket.IO, conecta la DB y arranca la aplicación.
 
-app.js: Aplicación Express. Configura middleware (CORS, JSON, Passport), monta las rutas (/api/users) y sirve el frontend estático desde client/.
+app.js -> Aplicación Express: Configura middleware (CORS, JSON, Passport), monta las rutas (/api/users) y sirve el frontend estático desde client/.
 
 socket.gateway.js: Lógica de Socket.IO. Gestiona la lista de usuarios en línea, la conexión, desconexión y el envío de notificaciones directas (send_notification).
 
@@ -70,7 +70,7 @@ Para usarlo en Modo de Desarrollo -> npm run dev
 
 Si lo queres usar en el Modo de Producción -> npm start
 
-El servidor se iniciará y se conectará a la base de datos, y Socket.IO estará escuchando en el puerto especificado (por defecto, 3000).
+El servidor se iniciará y se conecta a la base de datos, y Socket.IO estará escuchando en el puerto especificado (por defecto, 3000).
 
 # 🖥️ Funcionalidad Detallada de Archivos
 
@@ -88,7 +88,7 @@ DELETE /api/users/:id: Requiere autenticación (authMiddleware) para eliminar un
 --------------------------------------------------------------------------------------------------------
 
 user.create.dto.js / user.update.dto.js: Estos archivos definen los Data Transfer Objects (DTOs) usando la librería Joi.
-Aseguran que los datos enviados a las rutas de registro y actualización cumplen con los requisitos mínimos (ej: password mínimo 6 caracteres, email válido, username entre 3 y 30 caracteres).
+Asegura que los datos enviados a las rutas de registro y actualización cumplen con los requisitos mínimos (ej: password mínimo 6 caracteres, email válido, username entre 3 y 30 caracteres).
 
 user.controller.js: Implementa la lógica de negocio para las rutas de usuario, interactuando directamente con TypeORM (repositorio de UserEntity).
 
@@ -106,7 +106,7 @@ socket.gateway.js (Gestión de Sockets): Maneja la lógica pura de la conexión 
 
 onlineUsers: Array para mapear userId con socketId.
 
-Envío de Notificaciones: El evento send_notification utiliza el receiverId para encontrar el socket específico y usar io.to(socketId).emit('receive_notification', message) para el envío directo.
+Envío de Notificaciones: El evento send_notification usa el receiverId para encontrar el socket específico y usar io.to(socketId).emit('receive_notification', message) para el envío directo.
 
 # client/index.html (Frontend de Prueba)
 
